@@ -1,0 +1,11 @@
+[package]
+name = "gpmf-parser"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Pure-Rust parser for GoPro GPMF (General Purpose Metadata Format) telemetry data"
+repository = "https://github.com/gopro/gpmf-parser"
+keywords = ["gpmf", "gopro", "telemetry", "metadata", "parser"]
+categories = ["parser-implementations", "multimedia"]
+
+[dependencies]
